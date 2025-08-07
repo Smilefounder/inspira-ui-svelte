@@ -1,0 +1,3 @@
+[submodule ".inspira-ui-vue"]
+	path = .inspira-ui-vue
+	url = https://github.com/unovue/inspira-ui.git
